@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | White Light Restaurant</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet" />
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style4.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-uppercase" href="index.html">White Light</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="part2.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="part3.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="part4.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="part5.html">Reservation</a></li>
+        </ul>
+        <!-- 🌙 Theme Toggle -->
+        <button id="themeToggle" class="btn btn-outline-secondary ms-3">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Gallery Section -->
+  <section class="container py-5 mt-5 text-center fade-section">
+    <h2 class="mb-4 display-6 fw-bold">Our Gallery</h2>
+    <p class="text-muted mb-5">Take a look inside the world of White Light</p>
+
+    <div class="row g-4">
+      <!-- 6 images -->
+      <div class="col-md-4 col-sm-6 fade-up">
+        <div class="gallery-frame">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" class="img-fluid rounded gallery-img" alt="Dish 1">
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 fade-up">
+        <div class="gallery-frame">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" class="img-fluid rounded gallery-img" alt="Dish 2">
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 fade-up">
+        <div class="gallery-frame">
+          <img src="https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?auto=format&fit=crop&q=80&w=1740" class="img-fluid rounded gallery-img" alt="Dish 3">
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 fade-up">
+        <div class="gallery-frame">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" class="img-fluid rounded gallery-img" alt="Chef">
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 fade-up">
+        <div class="gallery-frame">
+          <img src="https://i.pinimg.com/1200x/1b/7d/d2/1b7dd2832265592920812755c676f8d8.jpg" class="img-fluid rounded gallery-img" alt="Interior">
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 fade-up">
+        <div class="gallery-frame">
+          <img src="https://i.pinimg.com/1200x/ac/e4/06/ace4067cb4e9c7822a04bb90169ae34a.jpg" class="img-fluid rounded gallery-img" alt="Wine">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-transparent border-0">
+        <img src="" class="img-fluid rounded-4 shadow-lg" id="lightboxImage" alt="Enlarged">
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-light text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2025 White Light Restaurant | All Rights Reserved</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script4.js"></script>
+</body>
+</html>

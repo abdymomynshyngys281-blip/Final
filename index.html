@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>White Light Restaurant</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-uppercase" href="#">White Light</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="part2.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="part3.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="part4.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="part5.html">Reservation</a></li>
+        </ul>
+        <!-- 🌞/🌙 Theme Toggle Button -->
+        <button id="themeToggle" class="btn btn-outline-secondary ms-3">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero d-flex align-items-center justify-content-center text-center text-light">
+    <div class="animate__animated animate__fadeInDown">
+      <h1 class="display-4 fw-bold">Experience the Taste of Elegance</h1>
+      <p class="lead mb-4">Fine dining in the heart of the city</p>
+      <a href="part5.html" class="btn btn-outline-light btn-lg">Book a Table</a>
+      <!-- Weather Info -->
+      <p id="weatherInfo" class="mt-4 fw-semibold"></p>
+    </div>
+  </section>
+
+  <!-- Popular Dishes -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Popular Dishes</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="2.jpg" class="card-img-top" alt="Steak">
+            <div class="card-body">
+              <h5 class="card-title">Grilled Steak</h5>
+              <p class="card-text">Juicy steak served with garlic butter and roasted vegetables.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="3.jpg" class="card-img-top" alt="Salmon">
+            <div class="card-body">
+              <h5 class="card-title">Seared Salmon</h5>
+              <p class="card-text">Fresh Atlantic salmon with creamy lemon sauce.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow">
+            <img src="4.jpg" class="card-img-top" alt="Pasta">
+            <div class="card-body">
+              <h5 class="card-title">Italian Pasta</h5>
+              <p class="card-text">Classic fettuccine alfredo with parmesan and herbs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2025 White Light Restaurant | All Rights Reserved</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

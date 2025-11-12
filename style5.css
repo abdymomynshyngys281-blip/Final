@@ -1,0 +1,100 @@
+/* ===== Reservation Background ===== */
+.reservation-bg {
+  position: relative;
+  min-height: 100vh;
+  background: url('11.jpg') center/cover no-repeat;
+}
+
+.reservation-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+.reservation-bg .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== FORM ===== */
+#reservationForm {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+#reservationForm:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #f8f9fa !important;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-link {
+  color: #222 !important;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #000 !important;
+}
+
+/* ===== THEME BUTTON ===== */
+#themeToggle {
+  border-color: #444;
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+#themeToggle:hover {
+  background-color: #222;
+  color: #fff;
+}
+
+/* ===== CONTACT ===== */
+.contact-info {
+  background-color: #111;
+}
+
+.contact-info h5 {
+  color: #f5c542;
+}
+
+/* ===== MAP ===== */
+.map-section iframe {
+  filter: grayscale(25%) brightness(90%);
+}
+
+/* ===== DARK MODE ===== */
+body.dark-mode {
+  background-color: #121212;
+  color: #eee;
+}
+
+body.dark-mode .navbar {
+  background-color: #1a1a1a !important;
+}
+
+body.dark-mode .nav-link {
+  color: #eee !important;
+}
+
+body.dark-mode #themeToggle {
+  color: #f8f8f8;
+  border-color: #bbb;
+}
+
+body.dark-mode #reservationForm {
+  background-color: rgba(30, 30, 30, 0.9);
+  color: #f8f8f8;
+}
+
+body.dark-mode .contact-info {
+  background-color: #000;
+}

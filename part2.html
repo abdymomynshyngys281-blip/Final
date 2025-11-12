@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | White Light Restaurant</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap" rel="stylesheet" />
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-uppercase" href="index.html">White Light</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="part2.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="part3.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="part4.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="part5.html">Reservation</a></li>
+        </ul>
+        <button id="themeToggle" class="btn btn-outline-secondary ms-3">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Section -->
+  <section class="container py-5 mt-5 text-center">
+    <h2 class="mb-4 display-6 fw-bold text-uppercase">Our Menu</h2>
+    <p class="mb-5 text-muted">Choose your category and mark your favorites</p>
+
+    <!-- Filter Buttons -->
+    <div class="mb-4">
+      <button class="btn btn-outline-dark m-1 filter-btn active" data-category="all">All</button>
+      <button class="btn btn-outline-dark m-1 filter-btn" data-category="main">Main Dishes</button>
+      <button class="btn btn-outline-dark m-1 filter-btn" data-category="dessert">Desserts</button>
+      <button class="btn btn-outline-dark m-1 filter-btn" data-category="drink">Drinks</button>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="row g-4 menu-container">
+
+      <!-- === MAIN DISHES === -->
+      <div class="col-md-4 menu-item" data-category="main" data-name="Grilled Steak">
+        <div class="card shadow-lg h-100">
+          <img src="5.jpg" class="card-img-top menu-img" alt="Steak" />
+          <div class="card-body">
+            <h5 class="card-title">Grilled Steak</h5>
+            <p class="card-text">Perfectly seared steak with garlic butter.</p>
+            <p class="text-muted mb-3">$25</p>
+            <button class="btn btn-outline-success favorite-btn">♡ Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 menu-item" data-category="main" data-name="Seared Salmon">
+        <div class="card shadow-lg h-100">
+          <img src="6.jpg" class="card-img-top menu-img" alt="Salmon" />
+          <div class="card-body">
+            <h5 class="card-title">Seared Salmon</h5>
+            <p class="card-text">Fresh Atlantic salmon with lemon butter.</p>
+            <p class="text-muted mb-3">$22</p>
+            <button class="btn btn-outline-success favorite-btn">♡ Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 menu-item" data-category="main" data-name="Italian Pasta">
+        <div class="card shadow-lg h-100">
+          <img src="4.jpg" class="card-img-top menu-img" alt="Pasta" />
+          <div class="card-body">
+            <h5 class="card-title">Italian Pasta</h5>
+            <p class="card-text">Classic fettuccine alfredo with parmesan and herbs.</p>
+            <p class="text-muted mb-3">$18</p>
+            <button class="btn btn-outline-success favorite-btn">♡ Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- === DESSERTS === -->
+      <div class="col-md-4 menu-item" data-category="dessert" data-name="Chocolate Lava Cake">
+        <div class="card shadow-lg h-100">
+          <img src="https://images.unsplash.com/photo-1673551490812-eaee2e9bf0ef?auto=format&fit=crop&w=1740&q=80" class="card-img-top menu-img" alt="Cake" />
+          <div class="card-body">
+            <h5 class="card-title">Chocolate Lava Cake</h5>
+            <p class="card-text">Warm chocolate cake with molten center.</p>
+            <p class="text-muted mb-3">$9</p>
+            <button class="btn btn-outline-success favorite-btn">♡ Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 menu-item" data-category="dessert" data-name="Tiramisu">
+        <div class="card shadow-lg h-100">
+          <img src="https://plus.unsplash.com/premium_photo-1695028378225-97fbe39df62a?auto=format&fit=crop&w=1740&q=80" class="card-img-top menu-img" alt="Tiramisu" />
+          <div class="card-body">
+            <h5 class="card-title">Tiramisu</h5>
+            <p class="card-text">Classic Italian dessert with coffee and mascarpone.</p>
+            <p class="text-muted mb-3">$8</p>
+            <button class="btn btn-outline-success favorite-btn">♡ Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 menu-item" data-category="dessert" data-name="Cheesecake">
+        <div class="card shadow-lg h-100">
+          <img src="https://i.pinimg.com/1200x/b1/c9/c0/b1c9c0d5b972484daa2fc79f52f0840f.jpg" class="card-img-top menu-img" alt="Cheesecake" />
+          <div class="card-body">
+            <h5 class="card-title">New York Cheesecake</h5>
+            <p class="card-text">Smooth vanilla cheesecake with berry topping.</p>
+            <p class="text-muted mb-3">$10</p>
+            <button class="btn btn-outline-success favorite-btn">♡ Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- === DRINKS === -->
+      <div class="col-md-4 menu-item" data-category="drink" data-name="Red Wine">
+        <div class="card shadow-lg h-100">
+          <img src="https://plus.unsplash.com/premium_photo-1682097091093-dd18b37764a5?auto=format&fit=crop&w=1740&q=80" class="card-img-top menu-img" alt="Wine" />
+          <div class="card-body">
+            <h5 class="card-title">Red Wine</h5>
+            <p class="card-text">Premium French Cabernet Sauvignon.</p>
+            <p class="text-muted mb-3">$14</p>
+            <button class="btn btn-outline-success favorite-btn">♡ Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 menu-item" data-category="drink" data-name="Cocktail">
+        <div class="card shadow-lg h-100">
+          <img src="https://i.pinimg.com/1200x/44/c7/ac/44c7aca027596b1298a34a4ac241ff33.jpg" class="card-img-top menu-img" alt="Cocktail" />
+          <div class="card-body">
+            <h5 class="card-title">Signature Cocktail</h5>
+            <p class="card-text">Refreshing mix of fruit juice and herbs.</p>
+            <p class="text-muted mb-3">$10</p>
+            <button class="btn btn-outline-success favorite-btn">♡ Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 menu-item" data-category="drink" data-name="Latte">
+        <div class="card shadow-lg h-100">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1740&q=80" class="card-img-top menu-img" alt="Latte" />
+          <div class="card-body">
+            <h5 class="card-title">Vanilla Latte</h5>
+            <p class="card-text">Creamy coffee with a touch of vanilla sweetness.</p>
+            <p class="text-muted mb-3">$7</p>
+            <button class="btn btn-outline-success favorite-btn">♡ Add to Favorites</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2025 White Light Restaurant | All Rights Reserved</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script2.js"></script>
+</body>
+</html>

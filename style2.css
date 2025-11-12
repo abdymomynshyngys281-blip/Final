@@ -1,0 +1,135 @@
+body {
+  font-family: "Open Sans", sans-serif;
+  background: linear-gradient(135deg, #fff8f0, #f7f1e3, #ffe8d6);
+  min-height: 100vh;
+  transition: background 0.4s, color 0.4s;
+}
+
+h2 {
+  font-family: "Playfair Display", serif;
+  letter-spacing: 1px;
+}
+
+.menu-img {
+  height: 230px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.favorite-btn.active {
+  background-color: #198754;
+  color: #fff;
+  border-color: #198754;
+}
+
+.filter-btn.active {
+  background-color: #222;
+  color: #fff;
+}
+
+/* === DARK MODE === */
+body.dark-mode {
+  background: linear-gradient(135deg, #0e0e0e, #1b1b1b, #2c2c2c);
+  color: #e0e0e0;
+}
+
+body.dark-mode .card {
+  background-color: #2a2a2a;
+  color: #fff;
+}
+
+body.dark-mode footer,
+body.dark-mode .navbar {
+  background-color: #111 !important;
+}
+
+body.dark-mode .favorite-btn.active {
+  background-color: #28a745;
+}
+
+/* ===== NAVBAR (панель меню) ===== */
+.navbar {
+  background-color: #f8f9fa !important; /* светлый фон */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.4s ease, color 0.4s ease;
+  z-index: 999;
+}
+
+.navbar-brand {
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #111 !important;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar-light .nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  margin-left: 8px;
+  transition: color 0.3s ease;
+}
+
+.navbar-light .nav-link:hover,
+.navbar-light .nav-link.active {
+  color: #000 !important;
+  text-decoration: underline;
+}
+
+/* ===== DARK MODE FOR NAVBAR ===== */
+body.dark-mode .navbar {
+  background-color: #1a1a1a !important;
+  border-bottom: 1px solid #333;
+  box-shadow: 0 2px 12px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .navbar-brand {
+  color: #f8f8f8 !important;
+}
+
+body.dark-mode .nav-link {
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode .nav-link:hover,
+body.dark-mode .nav-link.active {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+/* ===== Theme Toggle Button ===== */
+#themeToggle {
+  border-color: #444;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+#themeToggle:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+body.dark-mode #themeToggle {
+  border-color: #bbb;
+  color: #f8f8f8;
+}
+
+body.dark-mode #themeToggle:hover {
+  background-color: #f1f1f1;
+  color: #111;
+}
